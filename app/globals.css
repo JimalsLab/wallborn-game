@@ -96,3 +96,66 @@ footer { padding:65px clamp(24px,7vw,120px) 30px; background:#100a08; }.footer-b
   .enemy-copy { padding-left:20px; padding-right:20px; }.enemy-visual { min-height:470px; }.enemy-card { left:20px; bottom:20px; }.alpha-art { height:400px; }.alpha-notes { grid-template-columns:1fr; }.faq-section { padding-left:20px; padding-right:20px; }
 }
 @media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; animation:none!important; transition:none!important; } }
+
+/* Desktop builds, genuine gameplay gallery, and engine acknowledgements. */
+.download-group { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr)); gap:14px; width:min(100%,560px); }
+.download-group .download { min-width:0; width:100%; align-items:center; padding:14px 16px; font-size:14px; line-height:1.28; letter-spacing:.03em; }
+.download-group .download small { font-size:11px; line-height:1.35; letter-spacing:.03em; }
+.download-secondary { background:linear-gradient(180deg,#51382a,#36241a); border-color:#d6a25f; box-shadow:0 7px 0 #24150f,0 18px 35px rgba(30,12,7,.25); }
+.download-secondary:hover { box-shadow:0 9px 0 #24150f,0 20px 40px rgba(30,12,7,.3); }
+.hero-actions { gap:22px; flex-wrap:wrap; }
+.godot { display:flex; flex-direction:column; gap:8px; align-items:flex-start; border:0; border-left:1px solid rgba(248,232,193,.3); padding:0 0 0 22px; font:700 11px/1.5 Arial,sans-serif; }
+.godot img { width:128px; height:auto; object-fit:contain; }
+.godot:hover { color:var(--gold); }
+.board-window img { aspect-ratio:16/9; object-fit:contain; background:#1b130f; }
+.window-label { position:static; display:block; margin-top:8px; padding:8px 0 0; background:none; font-size:12px; }
+.enemies-section { grid-template-columns:minmax(0,.75fr) minmax(0,1.15fr); min-height:0; align-items:center; }
+.enemy-visual { min-height:0; margin:clamp(24px,4vw,70px) clamp(24px,5vw,80px) clamp(24px,4vw,70px) 0; padding:10px; border:1px solid #9e693e; background:#130d0a; box-shadow:0 22px 65px rgba(0,0,0,.4); }
+.enemy-visual::after { display:none; }
+.enemy-visual > img { width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; filter:none; }
+.enemy-card { position:static; min-width:0; padding:13px 10px 4px; background:none; border:none; backdrop-filter:none; }
+.enemy-card small { font-size:11px; }
+.enemy-card strong { margin:5px 0 0; font-size:20px; }
+.gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:auto; height:auto; gap:18px; }
+.shot,.shot-1 { grid-row:auto; aspect-ratio:auto; display:flex; flex-direction:column; align-items:stretch; }
+.shot img { width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:#20150f; }
+.shot > span { position:static; display:block; padding:14px 16px; color:#f0c27b; background:#291b13; font:700 13px/1.35 Arial,sans-serif; letter-spacing:.035em; text-align:left; }
+.shot:hover img { transform:none; filter:brightness(1.05); }
+.shot:focus-visible, .download:focus-visible, .godot:focus-visible { outline:2px solid #fff3d4; outline-offset:4px; }
+.chain-feature { margin-top:clamp(45px,6vw,90px); padding:clamp(22px,3vw,48px); border:1px solid #705038; background:radial-gradient(circle at 20% 20%,#3b261a,transparent 58%),#21150f; display:grid; grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr); gap:clamp(20px,4vw,60px); align-items:center; }
+.chain-feature h3 { font-size:clamp(31px,3.8vw,57px); line-height:1; text-transform:uppercase; }
+.chain-feature p:not(.kicker) { color:#d5c1a8; font:400 16px/1.65 Arial,sans-serif; }
+.chain-feature picture { display:block; border:1px solid #a17340; background:#120c09; }
+.chain-feature img { width:100%; height:auto; object-fit:contain; }
+.footer-downloads { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.godot-credit { display:flex; align-items:center; gap:20px; padding:27px 0; border-bottom:1px solid rgba(238,211,164,.18); }
+.godot-credit img { width:150px; height:auto; }
+.godot-credit p { color:#ead6ab; font:600 16px/1.5 Arial,sans-serif; margin:0 0 7px; }
+.godot-credit small { color:#b8a184; font:400 12px/1.6 Arial,sans-serif; }
+.godot-credit small a { text-decoration:underline; text-underline-offset:2px; }
+.godot-credit a:hover { color:#f5bc65; }
+@media (max-width:1000px) {
+  .enemies-section { grid-template-columns:1fr; }
+  .enemy-visual { min-height:0; margin:24px; }
+  .enemy-copy { padding-top:45px; }
+}
+@media (max-width:800px) {
+  .gallery,.chain-feature { grid-template-columns:1fr; }
+  .hero-content { padding-bottom:45px; }
+  .godot { padding:0; border-left:0; }
+  .footer-downloads { grid-template-columns:1fr; gap:0; }
+}
+@media (max-width:520px) {
+  .download-group { grid-template-columns:1fr; }
+  .godot-credit { align-items:flex-start; flex-direction:column; }
+  .godot img { width:112px; }
+  .chain-feature { padding:18px; }
+}
+
+.download-panel { width:min(100%,560px); }
+.download-panel .download-group { width:100%; }
+.download-alternates { display:flex; flex-wrap:wrap; gap:9px 18px; margin-top:17px; font:600 12px/1.5 Arial,sans-serif; color:#d5c1a8; }
+.download-alternates a { text-decoration:underline; text-underline-offset:2px; }
+.download-alternates a:hover { color:var(--gold); }
+.alpha-copy .download-alternates { color:#705944; }
+.alpha-copy .download-alternates a:hover { color:#a64c2c; }
