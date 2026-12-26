@@ -159,3 +159,5 @@ footer { padding:65px clamp(24px,7vw,120px) 30px; background:#100a08; }.footer-b
 .download-alternates a:hover { color:var(--gold); }
 .alpha-copy .download-alternates { color:#705944; }
 .alpha-copy .download-alternates a:hover { color:#a64c2c; }
+
+.public-build-id { color: inherit; font-size: 0.75rem; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; white-space: nowrap; }

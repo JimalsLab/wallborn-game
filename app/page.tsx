@@ -6,6 +6,7 @@ type Lang = 'en' | 'fr';
 const WINDOWS_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1x0EKn-56KEzbmFkhcKEi1tWkKWGmW2P2';
 const LINUX_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1g40Tf6ZRPZ1AyF7gtbShMAtrOV84zcxc';
 const WINDOWS_ARCHIVE_URL = 'https://drive.google.com/uc?export=download&id=16npSKSXyS0b2SNCDMNxroptBW1qhlQWd';
+const PUBLIC_BUILD_ID = '5fc36a31abf9';
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const asset = (path: string) => `${BASE_PATH}${path}`;
 
@@ -19,9 +20,10 @@ const copy = {
     download: 'Download for Windows',
     downloadMeta: 'Windows x64 · 168 MB · .exe',
     linuxDownload: 'Download for Linux',
-    linuxDownloadMeta: 'Linux x86_64 · 86 MB · .tar.gz',
-    windowsArchive: 'Windows ZIP (96 MB, instructions & licenses)',
+    linuxDownloadMeta: 'Linux x86_64 · 87 MB · .tar.gz',
+    windowsArchive: 'Windows ZIP (98 MB, instructions & licenses)',
     checksumLabel: 'SHA-256 checksums',
+    buildLabel: 'Build',
     godotThanks: 'Made with Godot Engine 4.7. Thank you to the Godot community!',
     godotAttribution: 'Godot logo © 2017 Andrea Calabró · CC BY 4.0',
     gameplayLabel: 'ACTUAL GAMEPLAY',
@@ -76,9 +78,10 @@ const copy = {
     download: 'Télécharger pour Windows',
     downloadMeta: 'Windows x64 · 168 Mo · .exe',
     linuxDownload: 'Télécharger pour Linux',
-    linuxDownloadMeta: 'Linux x86_64 · 86 Mo · .tar.gz',
-    windowsArchive: 'ZIP Windows (96 Mo, instructions et licences)',
+    linuxDownloadMeta: 'Linux x86_64 · 87 Mo · .tar.gz',
+    windowsArchive: 'ZIP Windows (98 Mo, instructions et licences)',
     checksumLabel: 'Sommes SHA-256',
+    buildLabel: 'Version',
     godotThanks: 'Réalisé avec Godot Engine 4.7. Merci à toute la communauté Godot !',
     godotAttribution: 'Logo Godot © 2017 Andrea Calabró · CC BY 4.0',
     gameplayLabel: 'CAPTURE DU JEU',
@@ -212,7 +215,7 @@ export default function Home() {
 function Kicker({ children }: { children: React.ReactNode }) { return <p className="kicker"><span />{children}</p>; }
 type Copy = (typeof copy)[Lang];
 function DownloadButtons({ t }: { t: Copy }) {
-  return <div className="download-panel"><div className="download-group"><DownloadButton href={WINDOWS_DOWNLOAD_URL} label={t.download} meta={t.downloadMeta} /><DownloadButton href={LINUX_DOWNLOAD_URL} label={t.linuxDownload} meta={t.linuxDownloadMeta} secondary /></div><div className="download-alternates"><a href={WINDOWS_ARCHIVE_URL}>{t.windowsArchive}</a><a href={asset('/wallborn-sha256.txt')}>{t.checksumLabel}</a></div></div>;
+  return <div className="download-panel"><div className="download-group"><DownloadButton href={WINDOWS_DOWNLOAD_URL} label={t.download} meta={t.downloadMeta} /><DownloadButton href={LINUX_DOWNLOAD_URL} label={t.linuxDownload} meta={t.linuxDownloadMeta} secondary /></div><div className="download-alternates"><a href={WINDOWS_ARCHIVE_URL}>{t.windowsArchive}</a><a href={asset('/wallborn-sha256.txt')}>{t.checksumLabel}</a><span className="public-build-id">{t.buildLabel} {PUBLIC_BUILD_ID}</span></div></div>;
 }
 
 function DownloadButton({ href, label, meta, secondary = false }: { href: string; label: string; meta: string; secondary?: boolean }) {
