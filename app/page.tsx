@@ -6,7 +6,7 @@ type Lang = 'en' | 'fr';
 const WINDOWS_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1x0EKn-56KEzbmFkhcKEi1tWkKWGmW2P2';
 const LINUX_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1g40Tf6ZRPZ1AyF7gtbShMAtrOV84zcxc';
 const WINDOWS_ARCHIVE_URL = 'https://drive.google.com/uc?export=download&id=16npSKSXyS0b2SNCDMNxroptBW1qhlQWd';
-const PUBLIC_BUILD_ID = 'e9b6f920d2a6';
+const PUBLIC_BUILD_ID = 'c6a9254ab4cb';
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const asset = (path: string) => `${BASE_PATH}${path}`;
 
@@ -18,10 +18,10 @@ const copy = {
     title: ['Outrun the rules.', 'Build the impossible.'],
     intro: 'The tabletop corridor game you love — twisted into a ruthless, run-based duel where walls become weapons, shortcuts become miracles, and every opponent rewrites the board.',
     download: 'Download for Windows',
-    downloadMeta: 'Windows x64 · 168 MB · .exe',
+    downloadMeta: 'Windows x64 · 176 MB · .exe',
     linuxDownload: 'Download for Linux',
-    linuxDownloadMeta: 'Linux x86_64 · 87 MB · .tar.gz',
-    windowsArchive: 'Windows ZIP (98 MB, instructions & licenses)',
+    linuxDownloadMeta: 'Linux x86_64 · 95 MB · .tar.gz',
+    windowsArchive: 'Windows ZIP (105 MB, instructions & licenses)',
     checksumLabel: 'SHA-256 checksums',
     buildLabel: 'Build',
     godotThanks: 'Made with Godot Engine 4.7. Thank you to the Godot community!',
@@ -76,10 +76,10 @@ const copy = {
     title: ['Contournez les règles.', 'Bâtissez l’impossible.'],
     intro: 'Le jeu de couloir sur plateau que vous aimez — transformé en duel impitoyable où les murs deviennent des armes, les raccourcis des miracles et chaque adversaire réécrit le terrain.',
     download: 'Télécharger pour Windows',
-    downloadMeta: 'Windows x64 · 168 Mo · .exe',
+    downloadMeta: 'Windows x64 · 176 Mo · .exe',
     linuxDownload: 'Télécharger pour Linux',
-    linuxDownloadMeta: 'Linux x86_64 · 87 Mo · .tar.gz',
-    windowsArchive: 'ZIP Windows (98 Mo, instructions et licences)',
+    linuxDownloadMeta: 'Linux x86_64 · 95 Mo · .tar.gz',
+    windowsArchive: 'ZIP Windows (105 Mo, instructions et licences)',
     checksumLabel: 'Sommes SHA-256',
     buildLabel: 'Version',
     godotThanks: 'Réalisé avec Godot Engine 4.7. Merci à toute la communauté Godot !',

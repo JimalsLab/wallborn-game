@@ -1,6 +1,6 @@
-WallBorn desktop builds - 2026-12-27 15:19 UTC - build e9b6f920d2a6
+WallBorn desktop builds - 2026-12-27 20:24 UTC - build c6a9254ab4cb
 SHA-256 (hex)
-7a49fdbb4ad5483cc0fe31b50cb92cc0b1f19a85587283874d0d48e4986c28a5  WallBorn.exe
-0cd6ea7cf2030bb10a9bd159e54f27de29c62b64c2a673d620c0a0bc1612ac31  WallBorn-Windows-x86_64.zip
-a56389c7aa8536fff6a0863876159a74b0e8bdfb90b579d30e8ffb8cccfd43e6  WallBorn-Linux-x86_64.tar.gz
-b97afb3ba4017e93b7647e86f66e02fd5e9b28f684b981bb10c7b2a5e9814e31  WallBorn.x86_64 (inside Linux archive)
+c2d9087c005d5cea6f8d88c85a18bb920ff410fdea1791f4328e779d964480f1  WallBorn.exe
+eb0bbfb27fe5c372868a5a0c19697875e52723b994a00f698170dc0a345b17a3  WallBorn-Windows-x86_64.zip
+e3ca8e18b1a5083549c5227a0ae34f345b0e68aac5d44f8eec05307f458351b5  WallBorn-Linux-x86_64.tar.gz
+585332aa98c87a49f4325c0a41d9ff7bb763c6fa52f8b55dc9adf842313b1ae5  WallBorn.x86_64 (inside Linux archive)
