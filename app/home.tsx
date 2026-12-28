@@ -5,7 +5,7 @@ import { browserLanguage, copy, languageById, languages, storageKey, type Copy, 
 const WINDOWS_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1x0EKn-56KEzbmFkhcKEi1tWkKWGmW2P2';
 const LINUX_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1g40Tf6ZRPZ1AyF7gtbShMAtrOV84zcxc';
 const WINDOWS_ARCHIVE_URL = 'https://drive.google.com/uc?export=download&id=16npSKSXyS0b2SNCDMNxroptBW1qhlQWd';
-const PUBLIC_BUILD_ID = '0574729ced44';
+const PUBLIC_BUILD_ID = 'd765348d31fb';
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const asset = (path: string) => `${BASE_PATH}${path}`;
 
