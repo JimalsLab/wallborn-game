@@ -22,7 +22,7 @@ for(const [route,lang,label,headline,boss] of [['','en','English','Outrun the ru
     assert.ok(h.includes('href="'+basePath+'/'+code+'/"')&&h.includes(endonym),route+' switcher '+code);
     assert.ok(h.includes('hrefLang="'+htmlLang+'"')||h.includes('hreflang="'+htmlLang+'"'),route+' language link '+htmlLang);
   }
-  assert.ok(h.includes('f7b69ebedfa4'),route+' preserves build identifier');
+  assert.ok(h.includes('6e91938140a5'),route+' preserves build identifier');
   assert.ok(!h.includes('{term:'),route+' raw game term');
   for(const m of h.matchAll(/(?:src|href)="([^"]+)"/g)){
     const u=m[1];
